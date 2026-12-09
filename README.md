@@ -74,7 +74,6 @@ assign dout = (state == S5) && din;
 ```
 sequence-detector-001001/
 ├── README.md
-├── .gitignore
 ├── src/
 │   └── sequence_detector.v        # design (Mealy FSM)
 ├── sim/
